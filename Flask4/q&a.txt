@@ -1,0 +1,2 @@
+What is python ? ||| Python is a high level programming language, it is a scripted language.
+How do declare a variable in python ? ||| You can declare a variable in python using the assignment operator = 
